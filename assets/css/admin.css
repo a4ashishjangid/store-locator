@@ -1,0 +1,95 @@
+/* Store Details Meta Box Styles */
+#store_locator_details .store-meta-group {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+#store_locator_details .store-meta-group:last-child {
+    border-bottom: none;
+}
+#store_locator_details .store-meta-group h4 {
+    margin-top: 0;
+}
+#store_locator_details .store-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    align-items: center;
+}
+#store_locator_details .store-meta-row label {
+    width: 150px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+#store_locator_details .store-meta-row input[type="text"],
+#store_locator_details .store-meta-row input[type="email"],
+#store_locator_details .store-meta-row input[type="number"] {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* ACF-style Toggle Switch */
+.sl-acf-switch {
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+}
+.sl-acf-switch input {
+    display: none;
+}
+.sl-acf-switch-track {
+    position: relative;
+    width: 65px;
+    height: 28px;
+    background-color: #dcdcde;
+    border-radius: 14px;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+.sl-acf-switch-on,
+.sl-acf-switch-off {
+    position: absolute;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 28px;
+    color: #fff;
+    transition: opacity 0.2s ease;
+}
+.sl-acf-switch-on {
+    left: 10px;
+    opacity: 0;
+}
+.sl-acf-switch-off {
+    right: 12px;
+    color: #50575e;
+    opacity: 1;
+}
+.sl-acf-switch-slider {
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    width: 24px;
+    height: 24px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease;
+}
+
+/* Checked State */
+.sl-acf-switch input:checked + .sl-acf-switch-track {
+    background-color: #007cba; /* WordPress blue */
+}
+.sl-acf-switch input:checked + .sl-acf-switch-track .sl-acf-switch-on {
+    opacity: 1;
+}
+.sl-acf-switch input:checked + .sl-acf-switch-track .sl-acf-switch-off {
+    opacity: 0;
+}
+.sl-acf-switch input:checked + .sl-acf-switch-track .sl-acf-switch-slider {
+    transform: translateX(37px);
+}
